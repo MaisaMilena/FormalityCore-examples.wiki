@@ -1,17 +1,17 @@
 # Using Formality Core with examples
 
-Let's take a look into [Formality Core](https://github.com/moonad/formality-core) making some simple execices.
+Let's take a look into [Formality Core](https://github.com/moonad/formality-core) making some simple exercises.
+A more deep explanation about the language can be found in [Formality Core Wiki](https://github.com/moonad/formality-core/wiki).
 
 ## How to use Formality Core
-... installation  
-... setting the environment  
-... running code with inets  
-... running code  
+1. You must have `npm` installed
+2. On Terminal run `npm i -g formality-core`
+3. Check its installation running `fmc`
 
+**To run FormalityCode files (`.fmc`), be sure to have only one `.fmc` per folder. This is a Formality restriction.** 
 > Obs: code comments are not working properly on Formality Core. Before run the code, delete the comments 
 
-## Basic elements
-**bool**: 1 represents true and 0 false 
+## Basic elements 
 **( )**: function application   
 **[ ]**: lambdas  
 ``` 
