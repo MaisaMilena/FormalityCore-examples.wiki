@@ -4,4 +4,4 @@
 [Basic elements](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Basic-elements)
 
 #### About...
-[Duplications](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Dup)
+[Duplications](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Duplication)
