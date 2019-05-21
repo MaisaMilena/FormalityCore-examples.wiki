@@ -1,14 +1,14 @@
 ## Basic elements 
 **( )**: function application   
 **[ ]**: lambdas  
-``` 
+```javascript
 def main:
   let id = [x] x
   (id 3)
 // output: 3
 ```
 **{ }**: used to contain primitive operations as sum (+), division (/), or (|). Operators has no precedence, so you have to organize them using {}.
-``` 
+``` javascript
 def main:
   let sum      = [a] [b] {a + b}
   let div      = [a] {a / 5} // integer division
