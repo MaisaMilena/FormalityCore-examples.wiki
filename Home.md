@@ -4,7 +4,7 @@ Let's take a look into [Formality Core](https://github.com/moonad/formality-core
 A more deep explanation about the language can be found in [Formality Core Wiki](https://github.com/moonad/formality-core/wiki).
 
 ## How to use Formality Core
-1. You must have `npm` installed
+1. You must have [`npm`](https://www.npmjs.com/get-npm) installed
 2. On Terminal run `npm i -g formality-core`
 3. Check its installation running `fmc`
 
@@ -12,9 +12,9 @@ A more deep explanation about the language can be found in [Formality Core Wiki]
 > Obs: code comments are not working properly on Formality Core. Before run the code, delete the comments 
 
 ## Running Formality Core code
-To simply run the code you can run `fmc main`.  
+On Terminal, go to the directory where Formality file is. To simply run the code, you can use `fmc main`.  
 To see other running options, open the Terminal and type "fmc". You should be able to see a lot of options.
-For now, let's take attention to two of them: 
+For now, let's pay attention to two of them: 
 1. shows stats: `fmc -s main`
 2. use an interpreter and preserves EAL boxes: `fmc -e main`
 
