@@ -1,5 +1,7 @@
 ## Dup
-Formality only allows us to use a term once. One way to use it twice is by using dup, which allow us to do duplications efficiently. To be able to use it, the term must be inside of a box and after using its value, it has to continue being inside of a box.  
+Formality only allows us to use a term once. One way to use it twice is by using dup, which allow us to do duplications efficiently.  
+**To be able to use dup, the term must be inside of a box and after using its value, it has to continue inside of a box**. Also, the number of boxes (or layers) containing a number cannot change due to [stratification condition](https://github.com/moonad/formality-core/wiki/Dups-and-Boxes#the-stratification-condition).  
+
 Try this:
 ```
 def square: [x]
