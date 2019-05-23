@@ -7,3 +7,5 @@
 [Duplications](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Duplication)
 
 [Pair](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Pair)
+
+[If](https://github.com/MaisaMilena/FormalityCore-examples/wiki/If)
