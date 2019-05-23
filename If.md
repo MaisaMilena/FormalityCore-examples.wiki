@@ -1,9 +1,18 @@
-If is written as `if n p`, where n == 1 evaluates to `fst p`, else, evaluates to `snd p`.
+It is a function that receives 2 arguments: a condition (evaluating 1 or 0) and a pair (branch for options in case 1 and case 0).
+`If` is written as `if n p`, where n == 1 evaluates to `fst p`, else, evaluates to `snd p`.
 
+`if`, `then:` and `else:` and be written in the same line or different ones.     
 For example:
-```
+```javascript
 def higher: [a] [b] 
   if {a > b}
     then: [m] [n] (m)
     else: [m] [n] (n)
+```
+
+```javascript
+def main:
+  let cond = then: "a" else: "b"
+  cond
+// output: &("a","b")
 ```
