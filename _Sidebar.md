@@ -9,3 +9,6 @@
 [Pair](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Pair)
 
 [If](https://github.com/MaisaMilena/FormalityCore-examples/wiki/If)
+
+#### Exercises
+[Working with If](https://github.com/MaisaMilena/FormalityCore-examples/wiki/If---exercise)
