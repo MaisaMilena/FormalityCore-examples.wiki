@@ -1,6 +1,5 @@
 ## Dup
-Formality only allows us to use a term once. One way to use it twice is by using dup, which allow us to do duplications efficiently.  
-**To be able to use dup, the term must be inside of a box and after using its value, it has to continue inside of a box**. Also, the number of boxes (or layers) containing a number cannot change due to [stratification condition](https://github.com/moonad/formality-core/wiki/Dups-and-Boxes#the-stratification-condition).  
+Formality only allows us to use a term once. One way to use it twice is by using `dup`, which allow us to do duplications efficiently. It takes a boxed value, unboxes it, and makes as many copies as needed. Also, the number of boxes (or layers) containing a number cannot change due to [stratification condition](https://github.com/moonad/formality-core/wiki/Dups-and-Boxes#the-stratification-condition).  
 
 Try this:
 ```
@@ -23,7 +22,7 @@ def square: [x]
 def main:
   (square #3)
 ```
-Oops! ``[ERROR]
+And we get: ``[ERROR]
 Duplication variable `num` must always have exactly 1 enclosing box on the body of:
 (dup num = x {num * num})``  
 The error is telling that we used a boxed number but forgot to put it back into a box. There are 2 ways of putting it into a box again:  
