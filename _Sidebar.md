@@ -16,3 +16,5 @@
 [Age group](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Age-group)
 
 [Ordering tuples](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Ordering-tuples)
+
+[Get biggest numbers](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Get-biggest-number)
