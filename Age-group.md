@@ -40,7 +40,7 @@ def main:
   (getCategory #15)
 ```
 Easy, right? Now assume that a teenager is someone with age less than or equal to 17. You have to work only with unboxed values to do it, that is, you can't use `dup`. How you are going to fix it?  
-You have 2 options:
+You have 3 options:
 1. Add 1 more parameter in `isTeenager`
 ```javascript
 def isTeenager: [x] [y]
@@ -56,5 +56,14 @@ def isTeenager: [x]
   {{aux1 < 17} | {aux2 == 17} }
 ...
 if (isTeenager &(age, age))
+...
+```
+3. Use `cpy` which can be used to copy numbers. Given a number `n`, returns `&(n, n)`, a `pair` with two copies of the element.
+```javascript
+def isTeenager: [x]
+  get &(aux1, aux2) = cpy x
+  {{aux1 < 17} | {aux2 == 17} }
+...
+if (isTeenager age)
 ...
 ```
