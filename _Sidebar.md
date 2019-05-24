@@ -14,3 +14,5 @@
 
 #### Exercises
 [Age group](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Age-group)
+
+[Ordering tuples](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Ordering-tuples)
