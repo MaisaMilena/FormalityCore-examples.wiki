@@ -17,4 +17,4 @@
 
 [Ordering tuples](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Ordering-tuples)
 
-[Get biggest numbers](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Get-biggest-number)
+[Max number](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Get-Max)
