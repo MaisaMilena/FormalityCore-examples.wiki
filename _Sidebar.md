@@ -15,6 +15,6 @@
 #### Exercises
 [Age group](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Age-group)
 
-[Ordering tuples](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Ordering-tuples)
+[Manipulating tuples](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Manipulating-tuples)
 
 [Max number](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Get-Max)
