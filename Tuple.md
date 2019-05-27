@@ -1,4 +1,16 @@
-Working on a code that uses a lot of boxes and `dup` can become complex, so is a good practice to avoid using them unnecessarily. A good option over `dup` is `cpy`, that applied to a number, return a `pair` of copies. The problem is that `cpy` only holds 2 copies, what if we want a lot more? Then we can use a `tuple`. The idea is similar to using a `pair` but a `tuple` can hold as many pre-fixed numbers of values as needed. Check this example:
+Working on a code that uses a lot of boxes and `dup` can become complex, so is a good practice to avoid using them unnecessarily. A good option over `dup` is `cpy`, that applied to a number, return a `pair` of copies. For example, if you want 4 copies of `1` you will need to do something like:
+```javascript
+def copy4: [x]
+  get &(aux1, aux2) = cpy x
+  get &(aux3, aux4) = cpy aux2
+  get &(aux5, aux6) = cpy aux4
+  &(&(aux1, aux3), &(aux5, aux6))
+
+def main:
+  (copy4 1) 
+// Outputs: &(&(1,1),&(1,1))
+```
+See that using `pair` to work with more than 2 values can become hard to read and manipulate. Luckily, this situation can be held by `tuple`. In a `tuple` the values are pre-defined to be used as parameters on some function. Check this example:
 ```javascript
 def main:
   let pair = &(1,2)
@@ -35,4 +47,3 @@ def main:
     {{{a + b} + c} + d} 
   )  
 ```
-
