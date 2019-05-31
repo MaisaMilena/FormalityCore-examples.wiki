@@ -1,10 +1,10 @@
-A pair is a structure that holds two values. It is written as `&(a, b)`.
+A pair is a structure that holds two values. It is written as `|a, b|`.
 
 To access the first element we use `fst pair` and for the second one, `snd pair`:
 
 ```javascript
 def main:
-  let p  = &(8, 9)
+  let p  = [8, 9]
   let f = fst p
   let s = snd p
   f
@@ -13,10 +13,10 @@ def main:
 
 Now, let's create a function that receives a pair and return a pair with doubled values.
 ```javascript
-def doublePair: [x]
+def doublePair: {x}
   let f = fst x
   let s = snd x
-  &({f * 2}, {s * 2})
+  [|f * 2|, |s * 2|]
 
 def main: 
   (doublePair 5)
@@ -27,10 +27,10 @@ Run it and you will receive an error about using `x` more than once. In the prev
 
 To solve this, we can use `get` keyword! It allows the extraction of the pair elements with a projection to hold its values. Take a look:
 ```javascript
-def doublePair: [x]
-  get &(f, s) = x
-  &({f * 2}, {s * 2})
+def doublePair: {x}
+  get [f, s] = x
+  [|f * 2|, |s * 2|]
 
 def main: 
-  (doublePair 5)
+  (doublePair [5, 2])
 ```
