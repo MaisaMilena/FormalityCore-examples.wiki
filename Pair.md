@@ -19,7 +19,7 @@ def doublePair: {x}
   [|f * 2|, |s * 2|]
 
 def main: 
-  (doublePair 5)
+  (doublePair [5, 2])
 ```
 > See that `fst` and `snd` doesn't need to be contained by parentheses because they are native operators. We only use parentheses to apply a function we created (as the case of doublePair).
 
