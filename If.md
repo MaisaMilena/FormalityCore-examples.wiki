@@ -4,15 +4,15 @@ It is a function that receives 2 arguments: a condition (evaluating 1 or 0) and 
 `if`, `then:` and `else:` and be written in the same line or different ones.     
 For example:
 ```javascript
-def higher: [a] [b] 
-  if {a > b}
-    then: [m] [n] (m)
-    else: [m] [n] (n)
+def higher: {a} {b} 
+  if |a > b|
+    then: "first element is higher"
+    else: "second element is higher"
 ```
 
 ```javascript
 def main:
-  let cond = then: "a" else: "b"
+  let cond = then: "true" else: "false"
   cond
-// output: &("a","b")
+// output: ["true","false"]
 ```
