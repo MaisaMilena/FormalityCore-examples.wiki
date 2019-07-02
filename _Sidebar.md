@@ -15,4 +15,4 @@
 
 [Manipulating tuples](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Manipulating-tuples)
 
-[Max number](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Get-Max)
+[Max number using tuples](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Get-Max) 
