@@ -10,6 +10,7 @@ def main:
   f
 // output: 8
 ```
+> See that `fst` and `snd` doesn't need to be contained by parentheses because they are native operators. We only use parentheses to apply a function we created (as the case of doublePair).
 
 Now, let's create a function that receives a pair and return a pair with doubled values.
 ```javascript
@@ -21,7 +22,6 @@ def doublePair: {x}
 def main: 
   (doublePair [5, 2])
 ```
-> See that `fst` and `snd` doesn't need to be contained by parentheses because they are native operators. We only use parentheses to apply a function we created (as the case of doublePair).
 
 Run it and you will receive an error about using `x` more than once. In the previous example, nothing went wrong because despite defining `f` and `s`, only the `f` value was computed. But now, we need to access both of them simultaneously.
 
