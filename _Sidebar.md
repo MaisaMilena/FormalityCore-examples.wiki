@@ -10,8 +10,6 @@
 
 [If](https://github.com/MaisaMilena/FormalityCore-examples/wiki/If)
 
-[Tuple and cpy](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Tuple)
-
 #### Exercises
 [Age group](https://github.com/MaisaMilena/FormalityCore-examples/wiki/Age-group)
 
