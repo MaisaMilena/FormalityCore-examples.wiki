@@ -33,4 +33,5 @@ def doublePair: {x}
 
 def main: 
   (doublePair [5, 2])
+// output: [10,4]
 ```
