@@ -12,11 +12,24 @@ def firstEle: {t}
 The return of `firstEle` says something like "given a tuple `t` with 4 pre-defined parameters, return only the value of `a`". It will work for any single return.
 Now suppose we want to return the 2 initial values. We start with something like this:
 ```javascript
-def firstsEle: [t]
+def firstsEle: {t}
   (t {a} {b} {c} {d} (a b))
 ```
-This will output `(1 2)`, we have `1` and `2`, that's "right", but when reading the output it means "one applied to two", and that doesn't make any sense. We can't work with these values anymore since they mean nothing.   
-The correct approach would be to return a `pair`, `[1, 1]` or a `tuple`, `{t} (t 1 2)`.
+This will output `(1 2)` if we evaluate it with the interpreter (`fmc main`, `fmc -u main`, `fmc -b main`), we have `1` and `2`, that's "right", but when reading the output it means "one applied to two", and that doesn't make any sense. We can't work with these values anymore since they mean nothing.   
+
+The correct approach would be to return a `pair`, `[1, 2]` or a `tuple`, `{t} (t 1 2)` in case of using this return as a parameter for another function.
+> Remember to check values on the interpreter and the interaction nets, as they may diverge. Using the interaction nets (`fmc -l main`) we would have the output as `1`, that is different from `(1,2)` on the interpreter meaning that something is wrong.
+
+One of the correct approaches:
+```javascript
+def firstsEle: {t}
+  (t {a} {b} {c} {d} [a, b])
+// output on the interpreter : [1,2]
+// output on interaction nets: [1,2]
+```
+
+**Challenge**:
+Using `firstEle` returning a tuple with 2 elements, get the first one.
 
 -----
 Now, let's inverse the order of the tuple. Do you have any idea on how to do it?  
