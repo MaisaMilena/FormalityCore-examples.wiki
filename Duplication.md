@@ -40,3 +40,15 @@ def square: {x}
 ```
 
 If running the code using `fmc -s main` (show stats) the code will result in 9, a type `Num`. Running it with `fmc -e main` (interpreter and preserves EAL boxes) will result in `#9`, a type !Num, this is, boxed Num. But this will be discussed later, don't worry :D
+
+## Cpy
+`cpy` allows to clone a number, creating multiple copies of it:
+
+```javascript
+def square: {x}
+  cpy x = x
+  |x * x|
+
+def main:
+  (square 3)
+```
